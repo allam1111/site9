@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RETRO REVIVAL - Vintage-inspired fashion brought back to life. Timeless style meets modern comfort.">
+    <meta name="keywords" content="vintage fashion, retro clothing, classic style, nostalgic fashion, throwback wear">
+    <title>RETRO REVIVAL | Vintage Fashion Reimagined</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Merriweather:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">✦ RETRO REVIVAL ✦</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" id="cartIcon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-video-wrap">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/4434152/4434152-sd_640_360_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="vintage-badge">EST. 1965</div>
+            <h1 class="hero-title">
+                <span class="typewriter" id="typewriter"></span>
+                <span class="cursor">|</span>
+            </h1>
+            <p class="hero-subtitle">Classic style never goes out of fashion</p>
+            <div class="hero-divider">
+                <span>✦</span>
+                <hr>
+                <span>✦</span>
+            </div>
+            <a href="#shop" class="hero-btn">Browse Collection</a>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section class="shop" id="shop">
+        <div class="section-header">
+            <span class="section-stamp">✦ CURATED PICKS ✦</span>
+            <h2 class="section-title">Vintage Vault</h2>
+            <p class="section-desc">Handpicked classics from the golden era</p>
+        </div>
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card flip-card" data-animate>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="product-image" style="background-image: url('src/img1.jpeg'); background-size: cover; background-position: center;">
+                            <div class="vintage-label">Classic</div>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <p class="back-text">"Timeless elegance meets everyday comfort"</p>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Corduroy Blazer</h3>
+                    <p class="product-price">$185.00</p>
+                    <div class="color-selector">
+                        <span class="color-circle active" data-color="#800020" style="background:#800020" title="Burgundy"></span>
+                        <span class="color-circle" data-color="#2E4F35" style="background:#2E4F35" title="Forest"></span>
+                        <span class="color-circle" data-color="#D2B48C" style="background:#D2B48C" title="Tan"></span>
+                        <span class="color-circle" data-color="#3d2b1f" style="background:#3d2b1f" title="Brown"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-tag" data-size="XS">XS</button>
+                        <button class="size-tag" data-size="S">S</button>
+                        <button class="size-tag active" data-size="M">M</button>
+                        <button class="size-tag" data-size="L">L</button>
+                        <button class="size-tag" data-size="XL">XL</button>
+                        <button class="size-tag" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card flip-card" data-animate>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="product-image" style="background-image: url('src/img2.jpeg'); background-size: cover; background-position: center;">
+                            <div class="vintage-label">Retro</div>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <p class="back-text">"Every stitch tells a story from decades past"</p>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">High-Waist Trousers</h3>
+                    <p class="product-price">$125.00</p>
+                    <div class="color-selector">
+                        <span class="color-circle active" data-color="#D2B48C" style="background:#D2B48C" title="Tan"></span>
+                        <span class="color-circle" data-color="#800020" style="background:#800020" title="Burgundy"></span>
+                        <span class="color-circle" data-color="#3d2b1f" style="background:#3d2b1f" title="Brown"></span>
+                        <span class="color-circle" data-color="#FAEBD7" style="background:#FAEBD7; border:1px solid #ccc;" title="Cream"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-tag" data-size="XS">XS</button>
+                        <button class="size-tag" data-size="S">S</button>
+                        <button class="size-tag active" data-size="M">M</button>
+                        <button class="size-tag" data-size="L">L</button>
+                        <button class="size-tag" data-size="XL">XL</button>
+                        <button class="size-tag" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card flip-card" data-animate>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="product-image" style="background-image: url('src/img3.jpeg'); background-size: cover; background-position: center;">
+                            <div class="vintage-label">1970s</div>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <p class="back-text">"Crafted with care, designed to endure"</p>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Tweed Newsboy Cap</h3>
+                    <p class="product-price">$55.00</p>
+                    <div class="color-selector">
+                        <span class="color-circle active" data-color="#2E4F35" style="background:#2E4F35" title="Forest"></span>
+                        <span class="color-circle" data-color="#800020" style="background:#800020" title="Burgundy"></span>
+                        <span class="color-circle" data-color="#D2B48C" style="background:#D2B48C" title="Tan"></span>
+                        <span class="color-circle" data-color="#555" style="background:#555" title="Charcoal"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-tag" data-size="XS">XS</button>
+                        <button class="size-tag" data-size="S">S</button>
+                        <button class="size-tag active" data-size="M">M</button>
+                        <button class="size-tag" data-size="L">L</button>
+                        <button class="size-tag" data-size="XL">XL</button>
+                        <button class="size-tag" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card flip-card" data-animate>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="product-image" style="background-image: url('src/img4.jpeg'); background-size: cover; background-position: center;">
+                            <div class="vintage-label">Best</div>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <p class="back-text">"Fashion fades, but style is eternal"</p>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Polka Dot Swing Dress</h3>
+                    <p class="product-price">$165.00</p>
+                    <div class="color-selector">
+                        <span class="color-circle active" data-color="#800020" style="background:#800020" title="Burgundy"></span>
+                        <span class="color-circle" data-color="#2E4F35" style="background:#2E4F35" title="Forest"></span>
+                        <span class="color-circle" data-color="#1a1a1a" style="background:#1a1a1a" title="Black"></span>
+                        <span class="color-circle" data-color="#FAEBD7" style="background:#FAEBD7; border:1px solid #ccc;" title="Cream"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-tag" data-size="XS">XS</button>
+                        <button class="size-tag" data-size="S">S</button>
+                        <button class="size-tag active" data-size="M">M</button>
+                        <button class="size-tag" data-size="L">L</button>
+                        <button class="size-tag" data-size="XL">XL</button>
+                        <button class="size-tag" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card flip-card" data-animate>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="product-image" style="background-image: url('src/img5.jpeg'); background-size: cover; background-position: center;">
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <p class="back-text">"Genuine leather, genuine character"</p>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Leather Bomber Jacket</h3>
+                    <p class="product-price">$295.00</p>
+                    <div class="color-selector">
+                        <span class="color-circle active" data-color="#3d2b1f" style="background:#3d2b1f" title="Brown"></span>
+                        <span class="color-circle" data-color="#1a1a1a" style="background:#1a1a1a" title="Black"></span>
+                        <span class="color-circle" data-color="#D2B48C" style="background:#D2B48C" title="Tan"></span>
+                        <span class="color-circle" data-color="#800020" style="background:#800020" title="Burgundy"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-tag" data-size="XS">XS</button>
+                        <button class="size-tag" data-size="S">S</button>
+                        <button class="size-tag active" data-size="M">M</button>
+                        <button class="size-tag" data-size="L">L</button>
+                        <button class="size-tag" data-size="XL">XL</button>
+                        <button class="size-tag" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card flip-card" data-animate>
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="product-image" style="background-image: url('src/img6.jpeg'); background-size: cover; background-position: center;">
+                            <div class="vintage-label">Limited</div>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <p class="back-text">"Where nostalgia meets modern craftsmanship"</p>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Plaid Wool Scarf</h3>
+                    <p class="product-price">$75.00</p>
+                    <div class="color-selector">
+                        <span class="color-circle active" data-color="#800020" style="background:#800020" title="Burgundy"></span>
+                        <span class="color-circle" data-color="#2E4F35" style="background:#2E4F35" title="Forest"></span>
+                        <span class="color-circle" data-color="#D2B48C" style="background:#D2B48C" title="Tan"></span>
+                        <span class="color-circle" data-color="#1a1a1a" style="background:#1a1a1a" title="Black"></span>
+                    </div>
+                    <div class="size-selector">
+                        <button class="size-tag" data-size="XS">XS</button>
+                        <button class="size-tag" data-size="S">S</button>
+                        <button class="size-tag active" data-size="M">M</button>
+                        <button class="size-tag" data-size="L">L</button>
+                        <button class="size-tag" data-size="XL">XL</button>
+                        <button class="size-tag" data-size="XXL">XXL</button>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>✦ RETRO REVIVAL ✦</h4>
+                <p>Bringing back the golden age of fashion. Every piece is a love letter to timeless style.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#story">Our Story</a></li>
+                    <li><a href="#">Returns</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Get in Touch</h4>
+                <p>hello@retrorevival.com</p>
+                <p>+1 (555) 196-5</p>
+                <p>Brooklyn, New York</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 RETRO REVIVAL. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
